@@ -1,0 +1,84 @@
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+/* Base colors */
+.badge.gray {
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+.badge.green {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.badge.red {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+/* Added colors */
+.badge.blue {
+  background-color: #dbeafe;
+  color: #1e3a8a;
+}
+
+.badge.yellow {
+  background-color: #fef9c3;
+  color: #854d0e;
+}
+
+.badge.purple {
+  background-color: #ede9fe;
+  color: #5b21b6;
+}
+
+.badge.pink {
+  background-color: #fce7f3;
+  color: #9d174d;
+}
+
+.badge.orange {
+  background-color: #ffedd5;
+  color: #9a3412;
+}
+
+.badge.teal {
+  background-color: #ccfbf1;
+  color: #115e59;
+}
+
+.badge.indigo {
+  background-color: #e0e7ff;
+  color: #3730a3;
+}
+
+.badge.lime {
+  background-color: #ecfccb;
+  color: #3f6212;
+}
+
+.badge.amber {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.badge--square {
+  border-radius: 6px;
+}
+
+.badge--pill {
+  border-radius: 9999px;
+}
+
+.badge-single-container {
+  display: flex;
+  flex-direction: column;
+  width: 90px;
+  height: 75px;
+}
